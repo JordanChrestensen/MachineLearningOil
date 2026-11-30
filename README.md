@@ -70,3 +70,10 @@ Launch the Gradio detection dashboard to visually test the model. The server lau
 ```bash
 python testmodel.py
 ```
+
+###  5. Translate model to ONNX for Jetson Nano
+
+This is needed because the current trained model is unable to run on the Jetson. This translates the model to a universal mathematical graph called Open Neural Network Exchange (ONNX)
+```bash
+python export_onnx.py
+```
