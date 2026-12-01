@@ -44,7 +44,7 @@ The pipeline uses a custom fine-tuned [**SegFormer-B2**](https://huggingface.co/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/JordanChrestensen/MachineLearningOil.git](https://github.com/JordanChrestensen/MachineLearningOil.git)
+git clone https://github.com/JordanChrestensen/MachineLearningOil.git
 cd MachineLearningOil
 ```
 
