@@ -1,12 +1,3 @@
-"""
-State 3 Simulator: SegFormer Oil Spill Detection & DJI XMP Pixel-to-GPS Projection.
-
-This desktop application loads aerial drone imagery, runs semantic segmentation
-using a fine-tuned SegFormer model to detect oil spills, extracts DJI XMP/EXIF
-telemetry, and projects target pixels (or full spill contours) onto real-world
-GPS coordinates and an interactive Folium satellite map.
-"""
-
 import math
 import os
 import re
